@@ -1,5 +1,5 @@
 
-````markdown
+
 # Hyprland Workspace Cycler
 
 Scripts to cycle through **non-empty workspaces** in Hyprland easily using custom keybinds.
@@ -24,8 +24,6 @@ Install dependencies on Arch Linux:
 ```bash
 sudo pacman -S hyprland jq
 ````
-
----
 
 ## Installation
 
