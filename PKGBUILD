@@ -8,7 +8,7 @@ url="https://github.com/SaimonDahal-02/hyprcyclr"
 license=('MIT')
 depends=('hyprland' 'jq')
 source=("cycle_next.sh" "cycle_prev.sh" "README.md")
-sha256sums=('40dc73c66aaad47584790653c73e9311882413fe40ea90ca5a66090ec107db03' '6f37ef548f8d1b262e7f6f83161ab779f62b25e45177bc6a8ebf135c5cfadb2b' 'b5fa586f7b0a01e8b6dc3b7def692182811783c8abad4e0790acce1e94d83a48') 
+sha256sums=('40dc73c66aaad47584790653c73e9311882413fe40ea90ca5a66090ec107db03' '6f37ef548f8d1b262e7f6f83161ab779f62b25e45177bc6a8ebf135c5cfadb2b' '0cc1f43a535e998cbf00f8d021f73e712e574e5fd1d2ceaee74d73a9f3b87f0e') 
 
 package() {
     # Install scripts
